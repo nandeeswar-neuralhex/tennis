@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0F172A;
+    color: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .mobile-container {
+    max-width: 430px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #0F172A;
+    min-height: 100vh;
+    position: relative;
+  }
+
+  .safe-area-top {
+    padding-top: 3rem;
+  }
+
+  .safe-area-bottom {
+    padding-bottom: 5rem;
+  }
+}
+
+@layer utilities {
+  .tap-highlight {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
